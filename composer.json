@@ -18,13 +18,15 @@
   },
   "extra": {
     "typo3/cms": {
-      "extension-key": "coderef"
+      "extension-key": "coderef",
+      "web-dir": ".Build/public"
     }
   },
   "require-dev": {
     "typo3/coding-standards": "^0.8.0"
   },
   "config": {
+    "vendor-dir": ".Build/vendor",
     "allow-plugins": {
       "typo3/cms-composer-installers": true,
       "typo3/class-alias-loader": true
